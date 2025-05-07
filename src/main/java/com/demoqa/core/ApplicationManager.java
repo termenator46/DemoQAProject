@@ -1,4 +1,4 @@
-package com.drmoqa.core;
+package com.demoqa.core;
 
 
 import com.demoqa.core.utils.MyListener;
@@ -31,7 +31,7 @@ public class ApplicationManager {
             WebDriverListener listener = new MyListener();
             driver = new EventFiringDecorator<>(listener).decorate(driver);
 
-            driver.get("https://demoqa.com");
+            driver.get("https://the-internet.herokuapp.com/");
             driver.manage().window().maximize();
             driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
             return driver;

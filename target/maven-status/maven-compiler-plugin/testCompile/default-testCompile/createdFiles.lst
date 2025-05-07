@@ -1,0 +1,10 @@
+com\drmoqa\core\TestBase.class
+com\drmoqa\test\SliderTest.class
+com\drmoqa\test\TestLinkRedit.class
+com\drmoqa\core\ApplicationManager.class
+com\drmoqa\test\TestChecjboxes.class
+com\drmoqa\test\TestDroDownList.class
+com\drmoqa\test\HoversTestmunu.class
+com\drmoqa\test\TestContextMenu.class
+com\drmoqa\test\TestUploader.class
+com\drmoqa\test\Windows.class

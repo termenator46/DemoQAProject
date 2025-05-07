@@ -1,0 +1,12 @@
+com\demoqa\Pages\HorizontalSlider.class
+com\demoqa\Pages\Checkboxes.class
+com\demoqa\windows\AlertPage.class
+com\demoqa\core\BasePage.class
+com\demoqa\core\utils\MyArgumentsProvider.class
+com\demoqa\Pages\DropdownList.class
+com\demoqa\Pages\ContextMenu.class
+com\demoqa\Pages\Hovers.class
+com\demoqa\core\utils\MyListener.class
+com\demoqa\Pages\FileUploader.class
+com\demoqa\Pages\HomePage.class
+com\demoqa\Pages\RedirectLink.class
