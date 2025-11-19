@@ -21,13 +21,13 @@ public class TestBase {
     public void init(TestInfo testInfo) {
         driver = app.startTest();
         logger.info("Start test " + testInfo.getDisplayName());
-    }
+    }}
 
-    @AfterEach
-    public void tearDown() {
-        app.stopTest();
-        logger.info("Stop test");
-        logger.info("========================================");
-    }
-}
-
+//    @AfterEach
+//    public void tearDown() {
+//        app.stopTest();
+//        logger.info("Stop test");
+//        logger.info("========================================");
+//    }
+//}
+//

@@ -35,4 +35,3 @@ public String getEffectiveBackgroundColor(WebElement element, WebDriver driver) 
 }
 checkboxesPage.unmarkMarkCheckbox()
         .verifyMark("rgb(255, 255, 255)")
-        

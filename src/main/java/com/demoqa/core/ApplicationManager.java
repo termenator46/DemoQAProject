@@ -13,33 +13,34 @@ import java.time.Duration;
 
 public class ApplicationManager {
 
-        String browser;
-        public WebDriver driver;
+    String browser;
+    public WebDriver driver;
 
-        public ApplicationManager(String browser) {
-            this.browser = browser;
-        }
-
-        public WebDriver startTest() {
-            System.err.close();
-            switch (browser) {
-                case "chrome" -> driver = new ChromeDriver();
-                case "firefox" -> driver = new FirefoxDriver();
-                case "edge" -> driver = new EdgeDriver();
-            }
-
-            WebDriverListener listener = new MyListener();
-            driver = new EventFiringDecorator<>(listener).decorate(driver);
-
-            driver.get("https://the-internet.herokuapp.com/");
-            driver.manage().window().maximize();
-            driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
-            return driver;
-        }
-
-        public void stopTest() {
-            driver.quit();
-        }
+    public ApplicationManager(String browser) {
+        this.browser = browser;
     }
+
+    public WebDriver startTest() {
+        System.err.close();
+        switch (browser) {
+            case "chrome" -> driver = new ChromeDriver();
+            case "firefox" -> driver = new FirefoxDriver();
+            case "edge" -> driver = new EdgeDriver();
+        }
+        WebDriverListener listener = new MyListener();
+        driver = new EventFiringDecorator<>(listener).decorate(driver);
+
+        driver.get("https://the-internet.herokuapp.com/");
+        driver.manage().window().maximize();
+        driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
+        return driver;
+    }
+
+    public void stopTest() {
+        driver.quit();
+    }
+}
+
+
 
 
